@@ -1,1 +1,1 @@
-### For backend documentation please check this repo wiki
+### For backend documentation please check this repo [wiki](https://github.com/omkaar87/dating-ai-backend/wiki).
