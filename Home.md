@@ -5,3 +5,6 @@ This AI-driven dating app brings together swipe-and-match fun with intelligent m
 Developed responsive single-page applications using React, modern JavaScript, and React hooks, integrating with backend APIs for seamless user experiences.
 
 <img height="32" width="32" src="https://cdn.simpleicons.org/javascript/" /> &nbsp; <img height="32" width="32" src="https://cdn.simpleicons.org/react/" /> &nbsp; <img height="32" width="32" src="https://cdn.simpleicons.org/vite/" /> &nbsp; <img height="32" width="32" src="https://cdn.simpleicons.org/tailwindcss/" />
+
+### High-level architecture
+![image](https://github.com/user-attachments/assets/854fdda1-4098-4cf6-86e8-a5e5b7ecafc3)
