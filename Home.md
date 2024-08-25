@@ -1,3 +1,5 @@
+Welcome to the dating-ai-frontend wiki!
+
 AI-driven dating app brings together swipe-and-match fun with intelligent match-making. Matched users can converse with AI chatbots, each possessing a distinct personality crafted from their profile, showcasing cutting-edge natural language processing capabilities.
 
 Developed responsive single-page applications using React, modern JavaScript, and React hooks, integrating with backend APIs for seamless user experiences.
